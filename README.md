@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Kirill2007g/Kirill2007g** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Python Developer | Telegram Bots | Backend
 
-Here are some ideas to get you started:
+## Stack
+- Python (aiogram, FastAPI)
+- SQLite, learning PostgreSQL
+- Git, Linux basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+Check out my pinned repositories ⬇️
+
+## Contact
+Odesa, Ukraine | Open to remote work
