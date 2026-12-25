@@ -18,8 +18,7 @@ Junior Python Developer | Telegram Bots | Backend
 **Инструменты и DevOps:**
 ![Docker](https://shields.io)
 ![Git](https://shields.io)
-
-
+ 
 
 ## Projects
 Check out my pinned repositories ⬇️
