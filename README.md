@@ -1,36 +1,9 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Kirill Korobeyko</h1>
+<h3 align="center">A Python Backend Developer</h3>
 
-Junior Python Developer | Telegram Bots | Backend
-
-### 🛠 Мой стек технологий
-
-<p><b>Backend & Bots:</b><br>
-<img src="https://shields.io" alt="Python">
-<img src="https://shields.io" alt="FastAPI">
-<img src="https://shields.io" alt="aiogram">
+<h3 align="left">Connect with me:</h3>
+<p align="left">
 </p>
 
-<p><b>Базы данных и миграции:</b><br>
-<img src="https://shields.io" alt="PostgreSQL">
-<img src="https://shields.io" alt="SQLite">
-<img src="https://shields.io" alt="Redis">
-<img src="https://shields.io" alt="Alembic">
-</p>
-
-<p><b>Инструменты и DevOps:</b><br>
-<img src="https://shields.io" alt="Docker">
-<img src="https://shields.io" alt="Git">
-</p>
-
-### Projects
-
-Check out my pinned repositories ⬇️
-
-### Contact
-
-<p>
-<a href="https://t.me"><img src="https://shields.io" alt="Telegram"></a>
-<a href="mailto:kapitanxek@gmail.com"><img src="https://shields.io" alt="Gmail"></a>
-</p>
-
-Odesa, Ukraine | Open to remote work
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
