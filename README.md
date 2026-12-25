@@ -1,27 +1,36 @@
-# Hi there 👋
+## Hi there 👋
 
 Junior Python Developer | Telegram Bots | Backend
 
 ### 🛠 Мой стек технологий
 
-**Backend & Bots:**
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![aiogram](https://shields.io)
+<p><b>Backend & Bots:</b><br>
+<img src="https://shields.io" alt="Python">
+<img src="https://shields.io" alt="FastAPI">
+<img src="https://shields.io" alt="aiogram">
+</p>
 
-**Базы данных и миграции:**
-![PostgreSQL](https://shields.io)
-![SQLite](https://shields.io)
-![Redis](https://shields.io)
-![Alembic](https://shields.io)
+<p><b>Базы данных и миграции:</b><br>
+<img src="https://shields.io" alt="PostgreSQL">
+<img src="https://shields.io" alt="SQLite">
+<img src="https://shields.io" alt="Redis">
+<img src="https://shields.io" alt="Alembic">
+</p>
 
-**Инструменты и DevOps:**
-![Docker](https://shields.io)
-![Git](https://shields.io)
- 
+<p><b>Инструменты и DevOps:</b><br>
+<img src="https://shields.io" alt="Docker">
+<img src="https://shields.io" alt="Git">
+</p>
 
-## Projects
+### Projects
+
 Check out my pinned repositories ⬇️
 
-## Contact
+### Contact
+
+<p>
+<a href="https://t.me"><img src="https://shields.io" alt="Telegram"></a>
+<a href="mailto:kapitanxek@gmail.com"><img src="https://shields.io" alt="Gmail"></a>
+</p>
+
 Odesa, Ukraine | Open to remote work
