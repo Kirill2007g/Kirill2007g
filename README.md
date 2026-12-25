@@ -20,6 +20,7 @@ Junior Python Developer | Telegram Bots | Backend
 ![Git](https://shields.io)
 
 
+
 ## Projects
 Check out my pinned repositories ⬇️
 
